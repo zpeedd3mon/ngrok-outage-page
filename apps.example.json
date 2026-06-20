@@ -1,0 +1,6 @@
+[
+  { "domain": "agronomy.grant4dfarms.com",     "internal_url": "https://petiole.internal" },
+  { "domain": "safety.grant4dfarms.com",        "internal_url": "https://safety.internal" },
+  { "domain": "pivotpackages.grant4dfarms.com", "internal_url": "https://pivotpackages.internal" },
+  { "domain": "gap.grant4dfarms.com",           "internal_url": "https://gap.internal" }
+]

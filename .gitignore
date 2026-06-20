@@ -1,0 +1,6 @@
+# never commit secrets or a real app registry with internal details
+.env
+*.key
+apps.json
+__pycache__/
+*.pyc
